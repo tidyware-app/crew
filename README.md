@@ -25,7 +25,7 @@ Every job would work the same way: the worker prepares, and you check and decide
 
 ## How to help
 
-- Join the discussion: [What would you hand to an overnight AI worker?](../../discussions)
+- Join the discussion: [What would you hand to an overnight AI worker?](https://github.com/tidyware-app/crew/discussions/1)
 - Or pick 1 to 3 jobs on the early list at https://tidyware.app/crew (we email you once: when Crew launches, or if we decide not to build it)
 - Or email support@tidyware.app
 
